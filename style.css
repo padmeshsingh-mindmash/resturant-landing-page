@@ -455,18 +455,15 @@ a {
     align-items: center;
     flex-wrap: wrap;
   }
-
   .logo img {
     width: 90px;
   }
-
   .menu-toggle {
     display: block;
     font-size: 30px;
     cursor: pointer;
     color: white;
   }
-
   .nav-right {
     display: none;
     width: 100%;
@@ -474,7 +471,6 @@ a {
     align-items: center;
     margin-top: 15px;
   }
-
   .nav-right.active {
     display: flex;
   }
