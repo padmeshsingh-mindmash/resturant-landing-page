@@ -6,10 +6,10 @@ html {
   padding: 0;
   box-sizing: border-box;
 }
-:root{--primary: #121212;
-  --text-color: #ffffff;
-  --secondary-bg: #1b1b1b;
-  --acent-color: #f4b400;
+:root{--primary: #1a1a1a;
+  --text-color: #f5f5f5;
+  --secondary-bg: #2c2c2c;
+  --acent-color: #d4af37;
 }
 body {
   font-family: Arial, Helvetica, sans-serif;
@@ -62,7 +62,7 @@ a {
   color: var(--acent-color);
 }
 .btn {
-  background-color: #d35400;
+  background-color: #a84300;
   color: white;
   padding: 10px 18px;
   border-radius: 30px;
