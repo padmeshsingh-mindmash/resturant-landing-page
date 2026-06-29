@@ -8,10 +8,18 @@ html {
   box-sizing: border-box;
 }
 
+:root{--primary: #121212;
+  --text-color: #ffffff;
+  --secondary-bg: #1b1b1b;
+  --acent-color: #f4b400;
+}
+  
+
+
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background-color: #121212;
-  color: #ffffff;
+  background-color: var(--primary-bg);
+  color: var(--text-color);
 }
 img {
   width: 100%;
@@ -19,13 +27,13 @@ img {
 }
 a {
   text-decoration: none;
-  color: #ffffff;
+  color: var(--text-color);
 }
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: rgba(0, 0, 0, 0.7);
+  background-color: var(--secondary-bg);
   position: fixed;
   width: 100%;
   top: 0;
@@ -34,9 +42,9 @@ a {
 
 .menu-toggle {
   display: none;
-  font-size: 32px;
+  font-size: 2rem;
   cursor: pointer;
-  color: white;
+  color: var(--text-color);
 }
 .nav-right {
   display: flex;
@@ -60,7 +68,7 @@ a {
 }
 
 .nav-links a:hover {
-  color: #f4b400;
+  color: var(--acent-color);
 }
 
 .btn {
@@ -76,7 +84,7 @@ a {
 }
 
 .btn:hover {
-  background-color: #f4b400;
+  background-color: var(--acent-color);
 
   color: black;
 }
@@ -139,19 +147,19 @@ a {
 
 .menu {
   padding: 100px 80px;
-  background-color: #1b1b1b;
+  background-color: var(--secondary-bg);
 }
 
 .menu h2 {
   text-align: center;
   font-size: 40px;
-  color: #f4b400;
+  color: var(--acent-color);
   margin-bottom: 15px;
 }
 
 .section-description {
   text-align: center;
-  color: #cccccc;
+  color: var(--text-color);
   font-size: 18px;
   margin-bottom: 50px;
 }
@@ -177,7 +185,7 @@ a {
 .card h3 {
   font-size: 24px;
   margin: 30px;
-  color: white;
+  color: var(--text-color);
 }
 
 .card p {
@@ -188,7 +196,7 @@ a {
 
 .card h4 {
   margin: 20px;
-  color: #f4b400;
+  color: (var(--acent-color));
   font-size: 22px;
 }
 .card:hover {
@@ -221,7 +229,7 @@ a {
 }
 .about-content h2 {
   font-size: 42px;
-  color: #f4b400;
+  color: var(--acent-color);
   margin-bottom: 25px;
 }
 .about-content p {
@@ -231,7 +239,7 @@ a {
   margin-bottom: 20px;
 }
 .about-features p {
-  color: white;
+  color: var(--text-color);
   font-weight: bold;
 }
 
@@ -242,7 +250,7 @@ a {
 .features h2 {
   text-align: center;
   font-size: 42px;
-  color: #f4b400;
+  color: var(--acent-color);
   margin-bottom: 50px;
 }
 .feature-container {
@@ -263,7 +271,7 @@ a {
 .feature-box h3 {
   font-size: 24px;
   margin-bottom: 20px;
-  color: #f4b400;
+  color: var(--acent-color);
 }
 .feature-box p {
   color: #d6d6d6;
@@ -274,7 +282,7 @@ a {
   background-color: #d35400;
 }
 .feature-box:hover h3 {
-  color: white;
+  color: var(--text-color);
 }
 
 .special {
@@ -291,7 +299,7 @@ a {
 }
 .special-content h2 {
   font-size: 42px;
-  color: #f4b400;
+  color: var(--acent-color);
   margin-bottom: 25px;
 }
 .special-content p {
@@ -307,7 +315,7 @@ a {
 .special-list li {
   font-size: 17px;
   margin-bottom: 15px;
-  color: white;
+  color: var(--text-color);
 }
 .special-image {
   flex: 1;
@@ -325,14 +333,14 @@ a {
 }
 
 .reviews {
-  background-color: #1b1b1b;
+  background-color: var(--secondary-bg);
   padding: 90px 80px;
 }
 
 .reviews h2 {
   text-align: center;
   font-size: 42px;
-  color: #f4b400;
+  color: var(--acent-color);
   margin-bottom: 15px;
 }
 
@@ -366,7 +374,7 @@ a {
 }
 
 .stars {
-  color: #f4b400;
+  color: var(--acent-color);
   font-size: 22px;
   margin-bottom: 20px;
 }
@@ -378,7 +386,7 @@ a {
 }
 
 .review-card h4 {
-  color: white;
+  color: var(--text-color);
   font-size: 18px;
 }
 
@@ -402,12 +410,12 @@ a {
 
 .contact-content h2 {
   font-size: 42px;
-  color: #f4b400;
+  color: var(--acent-color);
   margin-bottom: 20px;
 }
 
 .contact-content p {
-  color: #ffffff;
+  color: var(--text-color);
   line-height: 1.8;
   margin-bottom: 15px;
 }
@@ -417,7 +425,7 @@ a {
 }
 
 .contact-details p {
-  color: white;
+  color: var(--text-color);
   font-size: 18px;
 }
 
@@ -487,7 +495,7 @@ a {
   line-height: 1.8;
 }
 .footer h3 {
-  color: #f4b400;
+  color: var(--acent-color);
   margin-bottom: 20px;
 }
 .footer-links {
@@ -500,7 +508,7 @@ a {
   transition: 0.3s;
 }
 .footer-links a:hover {
-  color: #f4b400;
+  color: var(--acent-color);
 }
 .footer-contact p {
   color: #cccccc;
