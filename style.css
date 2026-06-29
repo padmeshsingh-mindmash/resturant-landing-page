@@ -40,7 +40,7 @@ a {
   cursor: pointer;
   color: var(--text-color);
 }
-.nav-right {
+.nav-last {
   display: flex;
   align-items: center;
   gap: 30px;
@@ -94,14 +94,14 @@ a {
   text-align: center;
   padding: 0 20px;
 }
-.hero-content {
+.hero-data {
   max-width: 680px;
 }
-.hero-content h1 {
+.hero-data h1 {
   font-size: 50px;
   margin-bottom: 18px;
 }
-.hero-content p {
+.hero-data p {
   font-size: 18px;
   line-height: 1.6;
   margin-bottom: 35px;
@@ -240,7 +240,7 @@ a {
 .speciality-box:hover h3 {
   color: var(--text-color);
 }
-.special {
+.unique {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -249,33 +249,33 @@ a {
   background-color: #121212;
   flex-wrap: wrap;
 }
-.special-content {
+.unique-content {
   flex: 1;
 }
-.special-content h2 {
+.unique-content h2 {
   font-size: 42px;
   color: var(--acent-color);
   margin-bottom: 25px;
 }
-.special-content p {
+.unique-content p {
   color: #d6d6d6;
   font-size: 18px;
   line-height: 1.8;
   margin-bottom: 25px;
 }
-.special-list {
+.unique-list {
   list-style: none;
   margin-bottom: 30px;
 }
-.special-list li {
+.unique-list li {
   font-size: 17px;
   margin-bottom: 15px;
   color: var(--text-color);
 }
-.special-image {
+.unique-image {
   flex: 1;
 }
-.special-image img {
+.unique-image img {
   width: 100%;
   height: 450px;
   object-fit: cover;
@@ -283,7 +283,7 @@ a {
   box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
   transition: 0.4s;
 }
-.special-image img:hover {
+.unique-image img:hover {
   transform: scale(1.03);
 }
 .feedback {
